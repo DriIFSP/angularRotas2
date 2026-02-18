@@ -1,0 +1,29 @@
+<header class="topo">
+  <div class="container">
+    <h1>Meus Poemas</h1>
+    <p class="subtitulo">Versos que atravessam o tempo e a alma</p>
+
+    <nav class="menu">
+      <a routerLink="/poema1" routerLinkActive="ativo" ariaCurrentWhenActive="page">
+        Primeiro Poema
+      </a>
+
+      <a routerLink="/poema2" routerLinkActive="ativo" ariaCurrentWhenActive="page">
+        Segundo Poema
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="conteudo">
+  <div class="container">
+    <!-- O componente da rota será renderizado aqui -->
+    <router-outlet></router-outlet>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <p>© 2026 • Coleção de Poemas</p>
+  </div>
+</footer>
